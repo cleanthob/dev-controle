@@ -11,8 +11,8 @@ export default function Home() {
       <Image
         src={heroImg}
         alt="Imagem hero do dev controle"
-        width={600}
-        className="max-width-sm md:max-w-xl"
+        width={550}
+        className="max-w-sm md:max-w-xl"
         loading="eager"
       />
     </main>
